@@ -1,0 +1,28 @@
+Ohms law:
+The current flowing through a conductor is directly proportional to the voltage applied across it,
+provided the temperature and other physical conditions remain constant.
+
+Mathematically:
+
+
+V=I×R
+
+Where:
+
+
+V = Voltage (volts)
+
+
+I = Current (amperes)
+
+
+R = Resistance (ohms)
+
+v=ir;
+i=v/r;
+r=v/i;
+
+
+
+
+This law is used for basic circuits although it i fundamental for

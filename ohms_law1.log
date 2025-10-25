@@ -1,0 +1,14 @@
+LTspice 24.1.10 for Windows
+Circuit: C:\Users\Joshua\Desktop\designwork\ltspice\ohms_law1.net
+Start Time: Sat Oct 25 06:48:15 2025
+solver = Normal
+Maximum thread count: 4
+tnom = 27
+temp = 27
+method = trap
+Direct Newton iteration for .op point succeeded.
+Total elapsed time: 0.329 seconds.
+
+Files loaded:
+C:\Users\Joshua\Desktop\designwork\ltspice\ohms_law1.net
+
